@@ -12,6 +12,11 @@
   status = 200
   force = true # COMMENT: ensure that we always redirect
 [[redirects]]
+  from = "/webapp"
+  to = "https://webapp.spielekuenstla.org"
+  status = 200
+  force = true # COMMENT: ensure that we always redirect
+[[redirects]]
   from = "/brettspielwochenende"
   to = "/20261023_brettspielwochenende"
 
