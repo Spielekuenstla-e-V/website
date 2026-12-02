@@ -4,7 +4,7 @@ image: /images/treff_banner.jpg
 featured: false
 authors:
   - jay
-date: Sun Apr 25 2026 14:00:00 GMT+0100 (IST)
+date: Sun Apr 25 2027 14:00:00 GMT+0100 (IST)
 meta:
   event: Vereinsinterner Spieletreff
   startTime: 14 Uhr
