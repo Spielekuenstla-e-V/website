@@ -27,6 +27,7 @@ function currentYear() {
             >Gründungssatzung</LinkTo></li>
           <li><a href="mailto:info@spielekuenstla.de">Kontakt</a></li>
           <li><LinkTo @route="page" @model="legal">Impressum</LinkTo></li>
+          <li><LinkTo @route="page" @model="privacy-policy">Datenschutzerklärung</LinkTo></li>
         </ul>
       </nav>
 
