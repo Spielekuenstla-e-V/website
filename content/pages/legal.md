@@ -1,31 +1,39 @@
 ---
-title: Mit ❤️ durch Spielekünstla e.V. erstellt
-image: /images/spielekuenstla-logo.png
+title: Impressum
+image:
 imageMeta:
   attribution:
   attributionLink:
 featured: false
 authors:
-  - jay
-  - jessi
-date: Tue Apr 18 2023 21:27:32 GMT+0100 (IST)
+  - dose
+date: Tue Dec 08 2026 22:50:00 GMT+0100 (IST)
 tags:
 ---
 
-__Kontaktinformationen:__
+Angaben gemäß § 5 DDG und § 18 Abs. 1 MStV
 
-Spielekünstla e.V.<br>
-Langer Graben 11 (Vereinssitz)<br>
-Lüerdisser Weg 91 (Veranstaltungsort)<br>
+**Spielekünstla e.V.**
+
+Langer Graben 11  (Vereinssitz)
+Lüerdisser Weg 91 (Veranstaltungsort)
 32657 Lemgo
 
-<a href="mailto:info@spielekuenstla.de">info@spielekuenstla.de</a>
+**Vertretungsberechtigter Vorstand gemäß § 26 BGB:**
 
-Vertreten durch:<br>
-* Dominik Remmert (1. Vorsitzender)<br>
-* Dominik Seidel (Stellv. Vorsitzender)<br>
-* Jessica van Dyck (Kassenwart)
+- Dominik Remmert (1. Vorsitzender)
+- Dominik Seidel (stellvertretender Vorsitzender)
+- Jessica van Dyck (Kassenwartin)
 
-Eingetragen im Vereinsregister in Lemgo<br>
-Registerblatt VR 1802
+Die Vorstandsmitglieder sind jeweils einzelvertretungsberechtigt und unter der Vereinsanschrift erreichbar.
+
+**Kontakt:**
+
+E-Mail: info@spielekuenstla.de
+
+**Vereinsregister:**
+
+Amtsgericht Lemgo, Registerblatt VR 1802
 Steuernummer 329/5754/1929
+
+Spielekünstla e.V. ist ein gemeinnütziger Verein.
