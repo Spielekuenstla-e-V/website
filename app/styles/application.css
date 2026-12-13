@@ -181,9 +181,9 @@ p {
 .site-nav-header {
   position: relative;
   z-index: 300;
-  padding-top: 12px;
-  padding-bottom: 12px;
   background: var(--primary);
+  padding: 12px 4vw;
+  overflow: scroll hidden;
 }
 
 .site-nav {

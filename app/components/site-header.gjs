@@ -8,7 +8,7 @@ import SvgIcon from 'spielekuenstla-website/components/svg-icon';
 // omitted. See MISSING-LINKS note in the footer component.
 
 <template>
-  <header class="site-nav-header outer">
+  <header class="site-nav-header">
     <div class="inner">
       <nav class="site-nav" aria-label="Hauptnavigation">
         <div class="site-nav-left">
