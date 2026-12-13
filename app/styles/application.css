@@ -337,7 +337,7 @@ p {
 .post-full-image img {
   width: 100%;
   height: 800px;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 @media (width <= 1170px) {
